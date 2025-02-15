@@ -1,4 +1,0 @@
-sidebar test
-fgfdgdfgdfg
-fdgdfgdf
-dfgdfg
